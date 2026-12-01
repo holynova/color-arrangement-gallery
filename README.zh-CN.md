@@ -24,4 +24,4 @@ pnpm run preview
 
 源码仓库：[holynova/color-arrangement-gallery](https://github.com/holynova/color-arrangement-gallery)。本仓库只存源码与原图，不配置自动托管或作品集收录。
 
-图片作品不附带开源复用许可；引用或再发布请先取得权利人许可。
+图库程序源自 [Image Gallery Template](https://github.com/holynova/image-gallery-template)，其 MIT 许可仅适用于复用的程序代码。图片作品不附带开源复用许可；引用或再发布请先取得权利人许可。
