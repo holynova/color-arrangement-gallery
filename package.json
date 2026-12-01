@@ -1,6 +1,6 @@
 {
   "name": "color-arrangement-gallery",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "type": "module",
   "description": "把日常物件按色相归类与排列的十幅视觉练习。",
