@@ -1,0 +1,1370 @@
+{
+  "version": 1,
+  "generatedBy": "image-gallery-template",
+  "processingSignature": "{\"pipeline\":1,\"widths\":{\"thumb\":[480,768],\"detail\":[960,1440,1920,2560]},\"quality\":{\"avif\":55,\"webp\":78,\"jpeg\":84}}",
+  "collections": [
+    "works"
+  ],
+  "images": [
+    {
+      "id": "image-刺绣线轴",
+      "slug": "刺绣线轴",
+      "source": "刺绣线轴.png",
+      "sourceHash": "2f757c975aca73820d7283ae0cbf6716ab95f83224712919ab89ecf63e09bfb8",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "色彩整理图集系列作品：刺绣线轴",
+      "caption": "刺绣线轴",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgED/9oADAMBAAIQAxAAAAG1FTltduRlGiqGxNZihAZsIuedAp//xAAfEAEAAgICAgMAAAAAAAAAAAABAgMAEhETECEiMkH/2gAIAQEAAQUCbffahKx4LFnNWbk/rWOzVzLp+XXgZKTuScZuVTWyUXcxHKoy3/fP/8QAGREAAgMBAAAAAAAAAAAAAAAAABABERIh/9oACAEDAQE/AYpZL6aX/8QAGREBAQADAQAAAAAAAAAAAAAAAQAQESEx/9oACAECAQE/AWPJdQckx//EAB8QAAIBAwUBAAAAAAAAAAAAAAABEQIhMRASICJxYf/aAAgBAQAGPwJpIW4tZ/RKPdIqyXE0SSXEPsxZFd4Ke8jFkXhTPH//xAAeEAEAAgIDAQEBAAAAAAAAAAABABEhQTFRYRBxgf/aAAgBAQABPyF7FZghhC8iex9XTz2hQDjKICg9hpEHDOyai88x9qAUjM2f5G48dyqcV7ih4lO2SpltKtC5QIUOu5ZtX1AlNLGL204gW4fnxv7/AP/aAAwDAQACAAMAAAAQgPH5hv8A/8QAGREAAwEBAQAAAAAAAAAAAAAAAAERIUFR/9oACAEDAQE/EOE8JrG0VZqCoTaf/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERMSH/2gAIAQIBAT8QqD1DUbEJYuKH/8QAHxABAAIDAAIDAQAAAAAAAAAAAQARITFBUWGRscHx/9oACAEBAAE/EL8G4NrqLSToMJxBgiiOH9hzH0KYRgZxwxKigE5H7lhWwbdV6PUSoQJz9ihVAqnYOMrBtLLutKqHxBwThYLF+S8Sw22NV2+dwqLL2cvmJGhtdRilc5VoQxcAp26qAAME76gACDNU/JQICMUZgA2eJ//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/刺绣线轴/thumb-480.avif",
+              "format": "avif",
+              "bytes": 38984
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/刺绣线轴/thumb-768.avif",
+              "format": "avif",
+              "bytes": 107830
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/刺绣线轴/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 199151
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/刺绣线轴/thumb-480.webp",
+              "format": "webp",
+              "bytes": 66680
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/刺绣线轴/thumb-768.webp",
+              "format": "webp",
+              "bytes": 192070
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/刺绣线轴/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 363302
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/刺绣线轴/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 72333
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/刺绣线轴/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 194939
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/刺绣线轴/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 385335
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/刺绣线轴/detail-960.avif",
+              "format": "avif",
+              "bytes": 162142
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/刺绣线轴/detail-1086.avif",
+              "format": "avif",
+              "bytes": 199151
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/刺绣线轴/detail-960.webp",
+              "format": "webp",
+              "bytes": 293490
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/刺绣线轴/detail-1086.webp",
+              "format": "webp",
+              "bytes": 363302
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/刺绣线轴/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 306090
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/刺绣线轴/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 385335
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-彩色铅笔",
+      "slug": "彩色铅笔",
+      "source": "彩色铅笔.png",
+      "sourceHash": "cdf388bfdf595de9dfbabd12741d2ea3bca20ec5392732ad60e1268ea039cded",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "色彩整理图集系列作品：彩色铅笔",
+      "caption": "彩色铅笔",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAgQFAwH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwH/2gAMAwEAAhADEAAAAaCpzp1cejt6W8QMaZqHQq6UeyUTary4/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDABETBBIhMhQgM//aAAgBAQABBQKR9i+ReknNA3qc8KBXBqC9ytyYFIxDaFtWY5HlKq2oIEUxcn7zdJOun7en/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAECERIxA//aAAgBAwEBPwFIjwayrIvXCctKjzWD/8QAGhEAAwEAAwAAAAAAAAAAAAAAAAERAhASIf/aAAgBAgEBPwHjsrB5a9Hiuj3VD//EAB4QAAEDBAMAAAAAAAAAAAAAAAABEBECMVFhEiCx/9oACAEBAAY/ApLKZbjAskaPHgTQtOCSzVMgnX//xAAdEAEAAgIDAQEAAAAAAAAAAAABABEhQTFRYRCh/9oACAEBAAE/IbHaYyifInod3xKmaurxGRs3AvVLV14AbjAFaSrQyXUrJiPsG4PpCJjCmJLhZ2gETmfpmWGZlRMbvtEon//aAAwDAQACAAMAAAAQEswS5m//xAAZEQEBAQEBAQAAAAAAAAAAAAABEQAhMUH/2gAIAQMBAT8QBJ9wuPR44y3w0N6NDt3/xAAYEQADAQEAAAAAAAAAAAAAAAAAARExIf/aAAgBAgEBPxBuKj3o1V0SUiLeDuQ//8QAIBABAAICAQQDAAAAAAAAAAAAAQARITFhQVGBkXGhwf/aAAgBAQABPxAulCzGHzECqKuxc3/fKl+eJXXu2cU6gyKIbO66BN4k1YhTwuosKGagAGEdrjbHZGUMhvP5Fe0Q8ykSq2dZRgAMIzcG2QA8FQiBQG9w4BkYuoTAvKq+pT7OUCIiF8xhGazBmFAFQdEDRV8wDsQDsepwHqZNHqf/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/彩色铅笔/thumb-480.avif",
+              "format": "avif",
+              "bytes": 28293
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/彩色铅笔/thumb-768.avif",
+              "format": "avif",
+              "bytes": 67195
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/彩色铅笔/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 128757
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/彩色铅笔/thumb-480.webp",
+              "format": "webp",
+              "bytes": 40204
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/彩色铅笔/thumb-768.webp",
+              "format": "webp",
+              "bytes": 96228
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/彩色铅笔/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 176978
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/彩色铅笔/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 58134
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/彩色铅笔/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 138519
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/彩色铅笔/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 264254
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/彩色铅笔/detail-960.avif",
+              "format": "avif",
+              "bytes": 102274
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/彩色铅笔/detail-1086.avif",
+              "format": "avif",
+              "bytes": 128757
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/彩色铅笔/detail-960.webp",
+              "format": "webp",
+              "bytes": 141512
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/彩色铅笔/detail-1086.webp",
+              "format": "webp",
+              "bytes": 176978
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/彩色铅笔/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 211353
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/彩色铅笔/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 264254
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-折纸鹤群",
+      "slug": "折纸鹤群",
+      "source": "折纸鹤群.png",
+      "sourceHash": "d305e04de58d3f918eecdfcebbeed1b88179a3c60e793263135a1d6015eadced",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "色彩整理图集系列作品：折纸鹤群",
+      "caption": "折纸鹤群",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAgMBBAD/xAAWAQEBAQAAAAAAAAAAAAAAAAACAQP/2gAMAwEAAhADEAAAAeucsNquSuufTJI0sFFbT0UhfKf/xAAeEAACAgICAwAAAAAAAAAAAAACEQABAyESIhMgMv/aAAgBAQABBQIiVDkdFlVAbh131CUxNkPKeLfCUKl/T04Mu+z04N+v/8QAGBEAAwEBAAAAAAAAAAAAAAAAARARAkH/2gAIAQMBAT8BGRFxVf/EABcRAAMBAAAAAAAAAAAAAAAAAAECEBH/2gAIAQIBAT8BZjDMn//EAB4QAAICAQUBAAAAAAAAAAAAAAABITERAhAgMmEi/9oACAEBAAY/Aos9IlmGSWZwzzazzZy6OzLdGmWOWdjsafp8f//EACAQAAMAAgICAwEAAAAAAAAAAAABESExQVGRoRBhwdH/2gAIAQEAAT8ht7BjlVPgcJa3KUuouh1iq9VVC7MD7OhmsZMKilneTisQSxDcaPAdGi9Qb+1CNdjR6HRMX16Efo5+IQh//9oADAMBAAIAAwAAABDGx3hA7//EABgRAQEBAQEAAAAAAAAAAAAAAAEAIREx/9oACAEDAQE/ENX2A5txMME55GX/xAAYEQEBAQEBAAAAAAAAAAAAAAABABEhMf/aAAgBAgEBPxAnCHhI3yJ27F//xAAfEAEAAgIDAQEBAQAAAAAAAAABABEhMUFhcVGhgdH/2gAIAQEAAT8QdwOA74llmqgcn3qULFcgUHsAkhN7t/kdmOr/ABLeG1sKNxaUNzVB7sjBtILlge4IsRGxGkj3v0al/itcvsDEBKw6AMHk/Y/fuoWzd6bMF27HGz2EyQ4sHcrt9/r2CZjfHJ7iqjWOB+ogupT5xKfCUxgxP//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/折纸鹤群/thumb-480.avif",
+              "format": "avif",
+              "bytes": 34827
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/折纸鹤群/thumb-768.avif",
+              "format": "avif",
+              "bytes": 74173
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/折纸鹤群/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 126078
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/折纸鹤群/thumb-480.webp",
+              "format": "webp",
+              "bytes": 45046
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/折纸鹤群/thumb-768.webp",
+              "format": "webp",
+              "bytes": 99686
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/折纸鹤群/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 180052
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/折纸鹤群/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 59007
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/折纸鹤群/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 134090
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/折纸鹤群/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 250801
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/折纸鹤群/detail-960.avif",
+              "format": "avif",
+              "bytes": 105506
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/折纸鹤群/detail-1086.avif",
+              "format": "avif",
+              "bytes": 126078
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/折纸鹤群/detail-960.webp",
+              "format": "webp",
+              "bytes": 145394
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/折纸鹤群/detail-1086.webp",
+              "format": "webp",
+              "bytes": 180052
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/折纸鹤群/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 200907
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/折纸鹤群/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 250801
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-海滩阳伞",
+      "slug": "海滩阳伞",
+      "source": "海滩阳伞.png",
+      "sourceHash": "47a312fed371fbbeb327d6bf988cabe1d136b39ce080774d914f2d9d8d67a0b1",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "色彩整理图集系列作品：海滩阳伞",
+      "caption": "海滩阳伞",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQT/xAAWAQEBAQAAAAAAAAAAAAAAAAADAgD/2gAMAwEAAhADEAAAAegg5oPKu2mPFKZNSKXCTjXtFj//xAAcEAACAwADAQAAAAAAAAAAAAAAAQIREgMhIiD/2gAIAQEAAQUCTOxScRa3lpvsqTaSbz6yNMy93K/Q3M43I6vyOjiq/j//xAAZEQEBAQEBAQAAAAAAAAAAAAABABEhAlH/2gAIAQMBAT8B0eWdn7DrLsecb//EABoRAAIDAQEAAAAAAAAAAAAAAAABAhESIWH/2gAIAQIBAT8Bz6aGxR4ONmuUf//EAB8QAAICAQQDAAAAAAAAAAAAAAABESExAhIiQSBRYv/aAAgBAQAGPwLlRMqBb+z5J1u+hadtCVL2iU8dEyTMslJbiZoeBUhYFOpDp5FkVNi4NeP/xAAeEAEAAwADAAMBAAAAAAAAAAABABEhMUFRIHGh0f/aAAgBAQABPyFRceJerzMnDCrK6l7VPFSzOpkqUCLamlhC8IMQtXC8HkXmCUXLxeOYqMQcRxO3sv8ApTwOPcW3JXUZt+ln1swcsV8f/9oADAMBAAIAAwAAABDwATXOz//EABkRAAMBAQEAAAAAAAAAAAAAAAABESFBsf/aAAgBAwEBPxC1RqG915wRpKhIwQ1L4f/EABkRAAMBAQEAAAAAAAAAAAAAAAABIRExsf/aAAgBAgEBPxB4cgfDWWOCk6hylmjRYh6f/8QAHhABAAICAgMBAAAAAAAAAAAAAQARITFBURBhcZH/2gAIAQEAAT8QrmFtL2HMCcymGoYEitoJpO8VdxoUOMofSZogjQPqNZ2bLUhXODXBH86Ko27gm1bmAxADQO+JyToTbChhCHpCu2RReXuVKFtl8uH5A5kltmF9JtF3Dh6hnD1BWnel/IRy6Nq1Xfh8XP/Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/海滩阳伞/thumb-480.avif",
+              "format": "avif",
+              "bytes": 48568
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/海滩阳伞/thumb-768.avif",
+              "format": "avif",
+              "bytes": 108215
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海滩阳伞/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 184524
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/海滩阳伞/thumb-480.webp",
+              "format": "webp",
+              "bytes": 71252
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/海滩阳伞/thumb-768.webp",
+              "format": "webp",
+              "bytes": 154808
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海滩阳伞/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 254170
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/海滩阳伞/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 79383
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/海滩阳伞/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 182864
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海滩阳伞/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 328626
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/海滩阳伞/detail-960.avif",
+              "format": "avif",
+              "bytes": 153364
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海滩阳伞/detail-1086.avif",
+              "format": "avif",
+              "bytes": 184524
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/海滩阳伞/detail-960.webp",
+              "format": "webp",
+              "bytes": 216432
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海滩阳伞/detail-1086.webp",
+              "format": "webp",
+              "bytes": 254170
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/海滩阳伞/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 268750
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海滩阳伞/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 328626
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-海玻璃",
+      "slug": "海玻璃",
+      "source": "海玻璃.png",
+      "sourceHash": "af5b0fdc677beb3112ce09cdce20ae559971e47fa5e08a9ed8efaa7622ab8500",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "色彩整理图集系列作品：海玻璃",
+      "caption": "海玻璃",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQABAQEBAQEAAAAAAAAAAAAABAMBAgAF/8QAFQEBAQAAAAAAAAAAAAAAAAAAAwL/2gAMAwEAAhADEAAAAWH9ALUj561jrJxNFW4GkUmrSvDq1I//xAAgEAACAgIBBQEAAAAAAAAAAAABAgARAxITECIxMzRD/9oACAEBAAEFAi6qWc7nIxxqd1dO7aB9ZhNpVzjE4xVVBfKxN3F+j9T5g9sodf/EABgRAQADAQAAAAAAAAAAAAAAAAABAhIh/9oACAEDAQE/AbKynjSesv/EABcRAQEBAQAAAAAAAAAAAAAAAAARAUH/2gAIAQIBAT8BrisyozY//8QAHhAAAgICAwEBAAAAAAAAAAAAAAERIQIQMUFRcaH/2gAIAQEABj8ChlOvCcIkTO2QoaPESWcF3pjvvWDn9MjL7rDXG//EABsQAAMAAwEBAAAAAAAAAAAAAAABESExQVGB/9oACAEBAAE/IVFmWK1hfDMqwTxGIzfpojCOhMiak8wZbp6Xg+YWXAphChIojptzSNr69KfWI8i8PASa8i5er079Ms3o96FaxSLwiUaSp//aAAwDAQACAAMAAAAQPeklux//xAAYEQADAQEAAAAAAAAAAAAAAAAAAREhMf/aAAgBAwEBPxDCqHtxmVITiModWn//xAAYEQEBAQEBAAAAAAAAAAAAAAARARAAMf/aAAgBAgEBPxBWnWezB11v/8QAIRABAQACAgEEAwAAAAAAAAAAAREAITFBUWFxgZGh4fD/2gAIAQEAAT8Qn/8ApPfA8/UKGW53A2Hk3y4XTTYnD2Y5UHnM+XAZ4sKJ6XxcRqRXl7OHKnL9DxmnJnV1g1G4m2zCIK7W/jCEAEA6xN7DodfWEaDAOJ8HGSIAqmVqgmmpeuzHjSj++cO10mfpgkakqzFsCnGtmAVQ13TAcgbZ3gToc3jNQFchn//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/海玻璃/thumb-480.avif",
+              "format": "avif",
+              "bytes": 43637
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/海玻璃/thumb-768.avif",
+              "format": "avif",
+              "bytes": 103945
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海玻璃/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 184274
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/海玻璃/thumb-480.webp",
+              "format": "webp",
+              "bytes": 67702
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/海玻璃/thumb-768.webp",
+              "format": "webp",
+              "bytes": 152226
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海玻璃/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 269140
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/海玻璃/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 73190
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/海玻璃/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 177339
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海玻璃/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 326855
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/海玻璃/detail-960.avif",
+              "format": "avif",
+              "bytes": 151380
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海玻璃/detail-1086.avif",
+              "format": "avif",
+              "bytes": 184274
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/海玻璃/detail-960.webp",
+              "format": "webp",
+              "bytes": 219578
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海玻璃/detail-1086.webp",
+              "format": "webp",
+              "bytes": 269140
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/海玻璃/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 264599
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海玻璃/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 326855
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-渔港小船",
+      "slug": "渔港小船",
+      "source": "渔港小船.png",
+      "sourceHash": "a0d10e1cc4142ae7baaaa50f442a9d6848e35b2526878d63ef8eb0f0ca1b150e",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "色彩整理图集系列作品：渔港小船",
+      "caption": "渔港小船",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAwQAAQIF/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//aAAwDAQACEAMQAAAB5xJpKwFoQ72VC+GgVJDKSNGV8S8//8QAHhAAAgICAgMAAAAAAAAAAAAAAAECERIhEBMiMkL/2gAIAQEAAQUC1WA6GKRF24ktLjyaoXpZe/lX17vd7xtmcjORZ//EABkRAAIDAQAAAAAAAAAAAAAAAAABEBIhQf/aAAgBAwEBPwHBrpWLR//EABcRAAMBAAAAAAAAAAAAAAAAAAABEBH/2gAIAQIBAT8BEbGp/8QAIBAAAQMEAgMAAAAAAAAAAAAAAAERMQIQIUEDcRIyUf/aAAgBAQAGPwIZGc9c/LJ4pEi0pGsD0oNdnxZcFeNFONECnJ0UdWbRMyTEDH//xAAcEAACAgMBAQAAAAAAAAAAAAABEQAhMUFRYYH/2gAIAQEAAT8hDXBB72HApI8y4LsdIIzS8LhFsH6hChG0Npmyxo4hrUB5uegpbiOWWLhLMtlMNQkJiWIbX/U2T7jps5ilmHkuXqyaX2ERQ2siAxZPX1CwX18QEi1Zn//aAAwDAQACAAMAAAAQsbT3CL//xAAaEQADAQEBAQAAAAAAAAAAAAAAAREh8DFB/9oACAEDAQE/EL4MoEkt7S7BIlO+jW0//8QAGBEBAQEBAQAAAAAAAAAAAAAAAQARITH/2gAIAQIBAT8QR9lnJxyDSVhwy//EACIQAQEAAgEDBQEBAAAAAAAAAAERACFRMWFxQcHR4fCBsf/aAAgBAQABPxBtA6gCnZ5yDtW0Txi3CzaAHI+2dIiOlGEJHUdK30+cNMGApTZ/uAYNYvuepchj9yUv1m5UtJ9O2IPIzHWbADQn6mPoR3rhoWIaTAQkJmmn3+sl1pmE68/ucTQRSvbFBYmP7+ZViYUj8+ecmkaIm968+OM6kIPFDSoOinTCiCFuHGDUorcOMSpJYO+f/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/渔港小船/thumb-480.avif",
+              "format": "avif",
+              "bytes": 51355
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/渔港小船/thumb-768.avif",
+              "format": "avif",
+              "bytes": 114833
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/渔港小船/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 190417
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/渔港小船/thumb-480.webp",
+              "format": "webp",
+              "bytes": 78662
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/渔港小船/thumb-768.webp",
+              "format": "webp",
+              "bytes": 169678
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/渔港小船/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 273354
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/渔港小船/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 90121
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/渔港小船/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 206911
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/渔港小船/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 362944
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/渔港小船/detail-960.avif",
+              "format": "avif",
+              "bytes": 161208
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/渔港小船/detail-1086.avif",
+              "format": "avif",
+              "bytes": 190417
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/渔港小船/detail-960.webp",
+              "format": "webp",
+              "bytes": 229794
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/渔港小船/detail-1086.webp",
+              "format": "webp",
+              "bytes": 273354
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/渔港小船/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 298809
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/渔港小船/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 362944
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-秋叶标本",
+      "slug": "秋叶标本",
+      "source": "秋叶标本.png",
+      "sourceHash": "607bd70ce9e927451c95d4371c5f8796cccba3edc0b700c827e8603b73c5cbec",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "色彩整理图集系列作品：秋叶标本",
+      "caption": "秋叶标本",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAgMBBP/EABcBAQEBAQAAAAAAAAAAAAAAAAIBAwD/2gAMAwEAAhADEAAAATfmeCOnVpfTa5TLkq6hcRG5q//EAB4QAAIDAAIDAQAAAAAAAAAAAAECABESECEDIjJB/9oACAEBAAEFAmYhwWyzsD4ySWrQbv5ikayt4mRKW69qhWZn7wD3Q4qZAn//xAAZEQACAwEAAAAAAAAAAAAAAAAAAQIQERL/2gAIAQMBAT8BiPMFSOj/xAAWEQEBAQAAAAAAAAAAAAAAAAABAAL/2gAIAQIBAT8B0tlZicwX/8QAHRAAAgIDAAMAAAAAAAAAAAAAAAEhMRARIgIgof/aAAgBAQAGPwK4xBLIs042RJqni9EsTgfLxQuPo5wpPHr0R//EAB0QAAMAAgMBAQAAAAAAAAAAAAABESExQVFhcdH/2gAIAQEAAT8hybI9IcpRs399YuWebCTb0Y9uxGaWB4zomko2UmO+CeCXhD6os9Z8CWkPezSZEPkyb0ML8/RRtN+ohoT7bhuxshBRC0f/2gAMAwEAAgADAAAAEDSahSDP/8QAGREBAQEAAwAAAAAAAAAAAAAAAQARMVGx/9oACAEDAQE/EBAVds5nPkskJl//xAAaEQEBAQADAQAAAAAAAAAAAAABABFRsdHx/9oACAECAQE/EGOEpAtbod+XPJF+yl//xAAeEAEAAgIDAAMAAAAAAAAAAAABABEhQTFRYXGBsf/aAAgBAQABPxCrrkCa68lCtIYiei6EvZWoEpCHa9vkXOiyVj3mM0KGi5xC9VHKivqXjYcNYXol8BcqOSMHA8PJPYDiZdhYRLG+d9TNQ1bFpRyE0dRJXWbeTuJsMw2DB3NFrZa/EUbMszkM6rcSzUlHPzBFJtC+xDrcyjW2CgxtU//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/秋叶标本/thumb-480.avif",
+              "format": "avif",
+              "bytes": 43075
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/秋叶标本/thumb-768.avif",
+              "format": "avif",
+              "bytes": 99288
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/秋叶标本/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 178127
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/秋叶标本/thumb-480.webp",
+              "format": "webp",
+              "bytes": 55870
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/秋叶标本/thumb-768.webp",
+              "format": "webp",
+              "bytes": 135712
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/秋叶标本/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 248952
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/秋叶标本/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 70904
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/秋叶标本/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 166418
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/秋叶标本/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 314897
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/秋叶标本/detail-960.avif",
+              "format": "avif",
+              "bytes": 144752
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/秋叶标本/detail-1086.avif",
+              "format": "avif",
+              "bytes": 178127
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/秋叶标本/detail-960.webp",
+              "format": "webp",
+              "bytes": 198548
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/秋叶标本/detail-1086.webp",
+              "format": "webp",
+              "bytes": 248952
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/秋叶标本/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 251390
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/秋叶标本/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 314897
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-积木小城",
+      "slug": "积木小城",
+      "source": "积木小城.png",
+      "sourceHash": "96075c6cb5eef6d0b4a6cf8a0c92c56ceaea7a0f6d8c3e7353a633c280043c33",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "色彩整理图集系列作品：积木小城",
+      "caption": "积木小城",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAgMEAQX/xAAVAQEBAAAAAAAAAAAAAAAAAAADAv/aAAwDAQACEAMQAAABunCUlfdzG3HQmUZ0NE2LBE3SSbaAU//EACEQAAEDBAEFAAAAAAAAAAAAAAEAAgMREiEjIgQTFDEy/9oACAEBAAEFApH2J0xB75uY+5T/AHgqlFBhzmXI9PVeMVHDYnHaTru1wlOGwjhThEERyPoBRjH/xAAYEQEBAQEBAAAAAAAAAAAAAAABACERQf/aAAgBAwEBPwHycZMh7LkX/8QAGREBAQADAQAAAAAAAAAAAAAAAQARIUEx/9oACAECAQE/AWPJQbHZN3L/xAAlEAABAwEGBwAAAAAAAAAAAAAAAQIxEQMQEiGBgiJBUWFxcrH/2gAIAQEABj8CTqoiirKXVVcvhKNKSpw3UgrizO480NozMeaHOBslp4No31LM/8QAGxAAAwEBAQEBAAAAAAAAAAAAAAERIUExUWH/2gAIAQEAAT8hnhXBChednRT/AMIJz2CtWmyiSCdW1PE4RhpNE9V3aL/DIox9XTfR/VF7eiK6xlOsNtVhr9PTlPNsGfXUhy6vwh5SuqiCJpcKsBCh+n//2gAMAwEAAgADAAAAEFSR9YoP/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQARMf/aAAgBAwEBPxDAEYU2txWuIY3/xAAYEQADAQEAAAAAAAAAAAAAAAAAARExIf/aAAgBAgEBPxBq+4S6EDhkXRlwf//EAB0QAQEAAgMBAQEAAAAAAAAAAAERACExQVFhcYH/2gAIAQEAAT8QmL18D65EVmVpXD+YGxU0MH86nuO6AAsbHDyEeg7TvEe4gBqGzFMUGgm4K/zAElVai/cuvIRen9yAoRtqv6Ym7Ndkc5LRLhescDeJB42Z8k/LlLTo5fMmqlDV3txVO8obNaNYJgeZtMUgFLHKR1xzm0AIANF7ZlHNo7wOV4X5kkNL1fmEYhM//9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/积木小城/thumb-480.avif",
+              "format": "avif",
+              "bytes": 28970
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/积木小城/thumb-768.avif",
+              "format": "avif",
+              "bytes": 69566
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/积木小城/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 132777
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/积木小城/thumb-480.webp",
+              "format": "webp",
+              "bytes": 42514
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/积木小城/thumb-768.webp",
+              "format": "webp",
+              "bytes": 102170
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/积木小城/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 182666
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/积木小城/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 60330
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/积木小城/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 139355
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/积木小城/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 259279
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/积木小城/detail-960.avif",
+              "format": "avif",
+              "bytes": 106048
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/积木小城/detail-1086.avif",
+              "format": "avif",
+              "bytes": 132777
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/积木小城/detail-960.webp",
+              "format": "webp",
+              "bytes": 147352
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/积木小城/detail-1086.webp",
+              "format": "webp",
+              "bytes": 182666
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/积木小城/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 208082
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/积木小城/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 259279
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-纽扣收藏",
+      "slug": "纽扣收藏",
+      "source": "纽扣收藏.png",
+      "sourceHash": "db3dffe57be6170e33de9a8b60a89936f01d1cb6dc99befadd7a15fe961f366c",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "色彩整理图集系列作品：纽扣收藏",
+      "caption": "纽扣收藏",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAQMCAP/EABYBAQEBAAAAAAAAAAAAAAAAAAIDAf/aAAwDAQACEAMQAAAB7ITtusNOW2NwxM0niolk6mj/xAAdEAACAwACAwAAAAAAAAAAAAAAAQIREiExECAi/9oACAEBAAEFAnKnq47qCdj7vQ38wZSZjhxsqiK5GIXfiPpR/8QAGREAAgMBAAAAAAAAAAAAAAAAAAEQESFB/9oACAEDAQE/AUsijpcf/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAEQETH/2gAIAQIBAT8BYuDmT//EAB0QAAIBBAMAAAAAAAAAAAAAAAABERAgUXEhMWH/2gAIAQEABj8CHyZ9p3BDIxc9iEIe6q3/xAAfEAACAwACAgMAAAAAAAAAAAAAAREhMUFREIFhcZH/2gAIAQEAAT8hwXPwNshLompK34Kxd1kpwjtU6ZFrSHNcv74HshwUgq6EtaSFxP0IE32LMNEHc9eKnDoxblkJe/KRYj//2gAMAwEAAgADAAAAEMF9oMN//8QAFxEBAQEBAAAAAAAAAAAAAAAAAQARIf/aAAgBAwEBPxAMcuqrcZjDvUwMdv/EABgRAAMBAQAAAAAAAAAAAAAAAAABIREx/9oACAECAQE/EGe9wToeVCUg9Ccw/8QAIBABAAICAgMAAwAAAAAAAAAAAQARITFBYVFxgaHB0f/aAAgBAQABPxCoVFU8PfuNSMG94MCmhRkXvyQRwUupVYYI4N7+yyYgGGPk1gRXOeD+M4FahSisavnuFDUbyZjgJVXn4w06Gq4EG4bka+OWURS0VtalvMWL0PcqVm/1iKvn8y6QLTuFvG1ZjfULiFWt7Z4yyrc8agYABkruf//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/纽扣收藏/thumb-480.avif",
+              "format": "avif",
+              "bytes": 34131
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/纽扣收藏/thumb-768.avif",
+              "format": "avif",
+              "bytes": 84338
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/纽扣收藏/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 161362
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/纽扣收藏/thumb-480.webp",
+              "format": "webp",
+              "bytes": 49250
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/纽扣收藏/thumb-768.webp",
+              "format": "webp",
+              "bytes": 131460
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/纽扣收藏/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 234938
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/纽扣收藏/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 64450
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/纽扣收藏/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 152566
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/纽扣收藏/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 292760
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/纽扣收藏/detail-960.avif",
+              "format": "avif",
+              "bytes": 131155
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/纽扣收藏/detail-1086.avif",
+              "format": "avif",
+              "bytes": 161362
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/纽扣收藏/detail-960.webp",
+              "format": "webp",
+              "bytes": 186342
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/纽扣收藏/detail-1086.webp",
+              "format": "webp",
+              "bytes": 234938
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/纽扣收藏/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 232401
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/纽扣收藏/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 292760
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-菜园番茄",
+      "slug": "菜园番茄",
+      "source": "菜园番茄.png",
+      "sourceHash": "6f5494987427b5dc14ed209f9063ffc1f831b7439e72e1409c16cc6e1807ac87",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "色彩整理图集系列作品：菜园番茄",
+      "caption": "菜园番茄",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAgMEAAH/xAAXAQEBAQEAAAAAAAAAAAAAAAACAQAD/9oADAMBAAIQAxAAAAGiclckx8LlaFnsB6vKs4zQzhV1X//EACAQAAEEAQQDAAAAAAAAAAAAAAEAAgMREhMhMkEiMUL/2gAIAQEAAQUCMlLMrVcCyS3nc/VWYtpDHbtJafjHGAT7PHuPn2UaUdNfiFiFg1Bjcv/EABgRAAMBAQAAAAAAAAAAAAAAAAABAhEh/9oACAEDAQE/AYRSWEoa4TWDs//EABcRAQEBAQAAAAAAAAAAAAAAAAEAAhH/2gAIAQIBAT8B0w2kjk4jN//EACAQAAEDBAIDAAAAAAAAAAAAAAABESEQMUGBAnESUYL/2gAIAQEABj8C6MsI8DHWC8e6Qs5HMDOh5PJun0cNm6bOJYsWEg//xAAfEAACAwEBAAIDAAAAAAAAAAABEQAhQTFRYZGxwfH/2gAIAQEAAT8hERRqhEsQJWRh5C4vY6YkZUS1nTSjxpj9Rag9q4IQYeuwCBXq2BQxrr6IQ2BzI9gJ/MKz2PweQlDX0n8ibMcmslwZQMqL9jDxCXsFgr2MCscn/9oADAMBAAIAAwAAABDP0Ct7v//EABcRAQEBAQAAAAAAAAAAAAAAAAEAMRH/2gAIAQMBAT8QLmWYcmXZjUMFOX//xAAaEQEBAQADAQAAAAAAAAAAAAABEQAhMVHw/9oACAECAQE/EHvOahcZk+63kZ1tyG//xAAgEAEBAAIDAAMAAwAAAAAAAAABEQAhMUFRYYGhcdHh/9oACAEBAAE/EGKyaU57uDblIPU4vGsbFIpRF7fjDvQATizauVxglMIfP+ZWJ1nJfMaCBEA/PR7gx9VQHToOsiSpqv1nCZ3QtnuCgLJLA9XN7a6KL3MmQgAPusbcB1OE5wlLrygNH7lAh9SH94sBq6J/HeHcjZOTm+4AHoCNJuZEpbZfdHvmbVRt+8EQEgYii8tneAKNFTjP/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/菜园番茄/thumb-480.avif",
+              "format": "avif",
+              "bytes": 41736
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/菜园番茄/thumb-768.avif",
+              "format": "avif",
+              "bytes": 86378
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/菜园番茄/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 146865
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/菜园番茄/thumb-480.webp",
+              "format": "webp",
+              "bytes": 56304
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/菜园番茄/thumb-768.webp",
+              "format": "webp",
+              "bytes": 113668
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/菜园番茄/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 188330
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/菜园番茄/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 72361
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/菜园番茄/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 157171
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/菜园番茄/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 276312
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/菜园番茄/detail-960.avif",
+              "format": "avif",
+              "bytes": 122848
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/菜园番茄/detail-1086.avif",
+              "format": "avif",
+              "bytes": 146865
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/菜园番茄/detail-960.webp",
+              "format": "webp",
+              "bytes": 157244
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/菜园番茄/detail-1086.webp",
+              "format": "webp",
+              "bytes": 188330
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/菜园番茄/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 226756
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/菜园番茄/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 276312
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

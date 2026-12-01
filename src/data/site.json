@@ -1,0 +1,33 @@
+{
+  "title": "色彩整理图集",
+  "description": "把日常物件按色相归类与排列的十幅视觉练习。",
+  "language": "zh-CN",
+  "features": {
+    "download": true,
+    "share": true
+  },
+  "layout": {
+    "mode": "grid",
+    "batchSize": 24,
+    "maxOutputBytes": 50000000,
+    "thumbWidths": [
+      480,
+      768
+    ],
+    "detailWidths": [
+      960,
+      1440,
+      1920,
+      2560
+    ],
+    "quality": {
+      "avif": 55,
+      "webp": 78,
+      "jpeg": 84
+    }
+  },
+  "analytics": {
+    "enabled": false,
+    "provider": "umami"
+  }
+}

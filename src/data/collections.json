@@ -1,0 +1,10 @@
+{
+  "collections": [
+    {
+      "id": "works",
+      "title": "全部作品",
+      "description": "把日常物件按色相归类与排列的十幅视觉练习。",
+      "order": 0
+    }
+  ]
+}
